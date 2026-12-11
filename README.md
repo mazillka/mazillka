@@ -99,7 +99,7 @@ After hours I ship things people actually install: browser extensions, Steam Dec
 
 | Project | What it does |
 |---|---|
-| [KidoVid](https://github.com/mazillka/kids-friendly-video-player) | Free, open-source offline video player for kids with parental lock and screen-time limits — [on Google Play](https://play.google.com/store/apps/details?id=com.kidovid.offlinevideoplayer) (Kotlin, Compose, Media3) |
+| [KidoVid](https://github.com/mazillka/KidoVid) | Free, open-source offline video player for kids with parental lock and screen-time limits — [on Google Play](https://play.google.com/store/apps/details?id=com.kidovid.offlinevideoplayer) (Kotlin, Compose, Media3) |
 
 ### 💼 Experience
 
