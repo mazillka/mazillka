@@ -69,8 +69,10 @@ After hours I ship things people actually install: browser extensions, Steam Dec
 |---|---|
 | [**deckyhub-plugin**](https://github.com/mazillka/deckyhub-plugin) ⭐ | Browse, install and update 1000+ Decky Loader plugins right in Gaming Mode |
 | [deckyhub-registry](https://github.com/mazillka/deckyhub-registry) | The curated plugin list behind DeckyHub's Discover page |
-| [deckyhub-ext](https://github.com/mazillka/deckyhub-ext) | Browser extension showing DeckyHub security information on GitHub |
+| [deckyhub-ext](https://github.com/mazillka/deckyhub-ext) | Browser extension showing DeckyHub security information on GitHub — on [Chrome Web Store](https://chromewebstore.google.com/detail/aiibhedbgiineocopdokapoaedeedhkc) and [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/deckyhub/) |
 | [deckyhub-site](https://github.com/mazillka/deckyhub-site) | Source of [deckyhub.com](https://deckyhub.com/), DeckyHub's website |
+| [deckyhub-plugin-template](https://github.com/mazillka/deckyhub-plugin-template) | Decky plugin template whose release workflow declares your repository for DeckyHub |
+| [Decky-UnhobbleX](https://github.com/mazillka/Decky-UnhobbleX) | Experimental, unofficial Decky plugin for UnhobbleX (multithreaded CPU PhysX) |
 
 **🧩 Browser extensions** — 300,000+ installs combined
 
