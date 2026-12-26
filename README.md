@@ -25,7 +25,7 @@ After hours I ship things people actually install: browser extensions, Steam Dec
 ### ⚡ Highlights
 
 - 🧩 **300,000+ installs** across my Chrome / Opera extensions
-- 🎮 **DeckyHub** — **10,000+ downloads**; browse and install 1000+ Steam Deck plugins from Gaming Mode
+- 🎮 **DeckyHub** — **20,000+ downloads**; browse and install 1000+ Steam Deck plugins from Gaming Mode
 - 📦 **webpack-copy-version-plugin** — **5,000+ npm downloads**; open-source build tool for browser extensions
 - 📨 Billing notification app serving **50,000+ customers** by email and SMS (Comporium)
 - 🛡️ Fixed **3,600+ high/medium vulnerabilities** across 26 production apps (GAF)
@@ -63,7 +63,7 @@ After hours I ship things people actually install: browser extensions, Steam Dec
 
 ### 🚀 Projects
 
-**🎮 Steam Deck** — DeckyHub has 10,000+ downloads · [deckyhub.com](https://deckyhub.com/)
+**🎮 Steam Deck** — DeckyHub has 20,000+ downloads · [deckyhub.com](https://deckyhub.com/)
 
 | Project | What it does |
 |---|---|
@@ -73,6 +73,7 @@ After hours I ship things people actually install: browser extensions, Steam Dec
 | [deckyhub-site](https://github.com/mazillka/deckyhub-site) | Source of [deckyhub.com](https://deckyhub.com/), DeckyHub's website |
 | [deckyhub-plugin-template](https://github.com/mazillka/deckyhub-plugin-template) | Decky plugin template whose release workflow declares your repository for DeckyHub |
 | [Decky-UnhobbleX](https://github.com/mazillka/Decky-UnhobbleX) | Experimental, unofficial Decky plugin for UnhobbleX (multithreaded CPU PhysX) |
+| [Spindeck-Plus](https://github.com/mazillka/Spindeck-Plus) | Rotary-wheel game launcher that replaces the Steam Deck home screen, a fork of [Spindeck](https://github.com/justinca92/spindeck) |
 
 **🧩 Browser extensions** — 300,000+ installs combined
 
@@ -102,6 +103,12 @@ After hours I ship things people actually install: browser extensions, Steam Dec
 | Project | What it does |
 |---|---|
 | [KidoVid](https://github.com/mazillka/KidoVid) | Free, open-source offline video player for kids with parental lock and screen-time limits — [on Google Play](https://play.google.com/store/apps/details?id=com.kidovid.offlinevideoplayer) (Kotlin, Compose, Media3) |
+
+**🎈 Web games**
+
+| Project | What it does |
+|---|---|
+| [kids-games](https://github.com/mazillka/kids-games) | 31 free, ad-free browser games for children aged 3 to 8, in Ukrainian and English — [play](https://mazillka.github.io/kids-games/) |
 
 ### 💼 Experience
 
