@@ -25,7 +25,7 @@ After hours I ship things people actually install: browser extensions, Steam Dec
 ### ⚡ Highlights
 
 - 🧩 **300,000+ installs** across my Chrome / Opera extensions
-- 🎮 **DeckyHub** — **20,000+ downloads**; browse and install 1000+ Steam Deck plugins from Gaming Mode
+- 🎮 **DeckyHub** — **30,000+ downloads**; browse and install 1000+ Steam Deck plugins from Gaming Mode
 - 📦 **webpack-copy-version-plugin** — **5,000+ npm downloads**; open-source build tool for browser extensions
 - 📨 Billing notification app serving **50,000+ customers** by email and SMS (Comporium)
 - 🛡️ Fixed **3,600+ high/medium vulnerabilities** across 26 production apps (GAF)
@@ -63,7 +63,7 @@ After hours I ship things people actually install: browser extensions, Steam Dec
 
 ### 🚀 Projects
 
-**🎮 Steam Deck** — DeckyHub has 20,000+ downloads · [deckyhub.com](https://deckyhub.com/)
+**🎮 Steam Deck** — DeckyHub has 30,000+ downloads · [deckyhub.com](https://deckyhub.com/)
 
 | Project | What it does |
 |---|---|
@@ -91,7 +91,7 @@ After hours I ship things people actually install: browser extensions, Steam Dec
 | [webpack-copy-version-plugin](https://github.com/mazillka/webpack-copy-version-plugin) | Copies the version from `package.json` into `manifest.json` — 5,000+ npm downloads |
 | [Browser-Extension-Template](https://github.com/mazillka/Browser-Extension-Template) | Starter template for Chrome / Opera extensions |
 
-**🏠 Home Assistant**
+**🏠 Home Assistant** — install both from one repository: [ha-addons](https://github.com/mazillka/ha-addons)
 
 | Project | What it does |
 |---|---|
