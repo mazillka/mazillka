@@ -65,55 +65,55 @@ After hours I ship things people actually install: browser extensions, Steam Dec
 
 **🎮 Steam Deck** — DeckyHub has 30,000+ downloads · [deckyhub.com](https://deckyhub.com/)
 
-| Project | What it does |
-|---|---|
-| [**deckyhub-plugin**](https://github.com/mazillka/deckyhub-plugin) ⭐ | Browse, install and update 1000+ Decky Loader plugins right in Gaming Mode |
-| [deckyhub-registry](https://github.com/mazillka/deckyhub-registry) | The curated plugin list behind DeckyHub's Discover page |
-| [deckyhub-ext](https://github.com/mazillka/deckyhub-ext) | Browser extension showing DeckyHub security information on GitHub — on [Chrome Web Store](https://chromewebstore.google.com/detail/aiibhedbgiineocopdokapoaedeedhkc) and [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/deckyhub/) |
-| [deckyhub-site](https://github.com/mazillka/deckyhub-site) | Source of [deckyhub.com](https://deckyhub.com/), DeckyHub's website |
-| [deckyhub-plugin-template](https://github.com/mazillka/deckyhub-plugin-template) | Decky plugin template whose release workflow declares your repository for DeckyHub |
-| [Decky-UnhobbleX](https://github.com/mazillka/Decky-UnhobbleX) | Experimental, unofficial Decky plugin for UnhobbleX (multithreaded CPU PhysX) |
-| [Spindeck-Plus](https://github.com/mazillka/Spindeck-Plus) | Rotary-wheel game launcher that replaces the Steam Deck home screen, a fork of [Spindeck](https://github.com/justinca92/spindeck) |
+| Project | What it does | Stack |
+|---|---|---|
+| [**deckyhub-plugin**](https://github.com/mazillka/deckyhub-plugin) ⭐ | Browse, install and update 1000+ Decky Loader plugins right in Gaming Mode | TypeScript, React, Python |
+| [deckyhub-registry](https://github.com/mazillka/deckyhub-registry) | The curated plugin list behind DeckyHub's Discover page | Python, JSON |
+| [deckyhub-ext](https://github.com/mazillka/deckyhub-ext) | Browser extension showing DeckyHub security information on GitHub — on [Chrome Web Store](https://chromewebstore.google.com/detail/aiibhedbgiineocopdokapoaedeedhkc) and [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/deckyhub/) | TypeScript, Webpack |
+| [deckyhub-site](https://github.com/mazillka/deckyhub-site) | Source of [deckyhub.com](https://deckyhub.com/), DeckyHub's website | Python, JavaScript |
+| [deckyhub-plugin-template](https://github.com/mazillka/deckyhub-plugin-template) | Decky plugin template whose release workflow declares your repository for DeckyHub | TypeScript, React, Python |
+| [Decky-UnhobbleX](https://github.com/mazillka/Decky-UnhobbleX) | Experimental, unofficial Decky plugin for UnhobbleX (multithreaded CPU PhysX) | TypeScript, React, Python |
+| [Spindeck-Plus](https://github.com/mazillka/Spindeck-Plus) | Rotary-wheel game launcher that replaces the Steam Deck home screen, a fork of [Spindeck](https://github.com/justinca92/spindeck) | TypeScript, React, Python |
 
 **🧩 Browser extensions** — 300,000+ installs combined
 
-| Project | What it does |
-|---|---|
-| [Menu-For-Google-Services-Ext](https://github.com/mazillka/Menu-For-Google-Services-Ext) | Quick-access menu for jumping between Google services |
-| [Insta-Save-Ext](https://github.com/mazillka/Insta-Save-Ext) | Save photos and videos from Instagram (archived) |
-| [Threads-Enhancer-Ext](https://github.com/mazillka/Threads-Enhancer-Ext) | Open-in-new-tab, copy-link and back-to-top buttons for Threads |
-| [Sensory-Accessibility-Ext](https://github.com/mazillka/Sensory-Accessibility-Ext) | Sensory accessibility tweaks for any web page |
+| Project | What it does | Stack |
+|---|---|---|
+| [Menu-For-Google-Services-Ext](https://github.com/mazillka/Menu-For-Google-Services-Ext) | Quick-access menu for jumping between Google services | TypeScript, SCSS, Webpack |
+| [Insta-Save-Ext](https://github.com/mazillka/Insta-Save-Ext) | Save photos and videos from Instagram (archived) | JavaScript, SCSS, Webpack |
+| [Threads-Enhancer-Ext](https://github.com/mazillka/Threads-Enhancer-Ext) | Open-in-new-tab, copy-link and back-to-top buttons for Threads | JavaScript, CSS |
+| [Sensory-Accessibility-Ext](https://github.com/mazillka/Sensory-Accessibility-Ext) | Sensory accessibility tweaks for any web page | TypeScript, Webpack |
 
 **🛠️ Developer tooling**
 
-| Project | What it does |
-|---|---|
-| [webpack-copy-version-plugin](https://github.com/mazillka/webpack-copy-version-plugin) | Copies the version from `package.json` into `manifest.json` — 5,000+ npm downloads |
-| [Browser-Extension-Template](https://github.com/mazillka/Browser-Extension-Template) | Starter template for Chrome / Opera extensions |
+| Project | What it does | Stack |
+|---|---|---|
+| [webpack-copy-version-plugin](https://github.com/mazillka/webpack-copy-version-plugin) | Copies the version from `package.json` into `manifest.json` — 5,000+ npm downloads | JavaScript, Webpack |
+| [Browser-Extension-Template](https://github.com/mazillka/Browser-Extension-Template) | Starter template for Chrome / Opera extensions | TypeScript, SCSS, Webpack |
 
 **🏠 Home Assistant** — install both from one repository: [ha-addons](https://github.com/mazillka/ha-addons)
 
-| Project | What it does |
-|---|---|
-| [ha-homereader-tts-addon](https://github.com/mazillka/ha-homereader-tts-addon) | Free browser-based text-to-speech with natural-sounding voices |
-| [ha-download-manager-addon](https://github.com/mazillka/ha-download-manager-addon) | Search, track and download media to HA storage (Node.js, Playwright, Vue) |
+| Project | What it does | Stack |
+|---|---|---|
+| [ha-homereader-tts-addon](https://github.com/mazillka/ha-homereader-tts-addon) | Free browser-based text-to-speech with natural-sounding voices | JavaScript, Docker |
+| [ha-download-manager-addon](https://github.com/mazillka/ha-download-manager-addon) | Search, track and download media to HA storage | TypeScript, Vue, Node.js, Playwright |
 
 **📱 Android**
 
-| Project | What it does |
-|---|---|
-| [KidoVid](https://github.com/mazillka/KidoVid) | Free, open-source offline video player for kids with parental lock and screen-time limits — [on Google Play](https://play.google.com/store/apps/details?id=com.kidovid.offlinevideoplayer) (Kotlin, Compose, Media3) |
+| Project | What it does | Stack |
+|---|---|---|
+| [KidoVid](https://github.com/mazillka/KidoVid) | Free, open-source offline video player for kids with parental lock and screen-time limits — [on Google Play](https://play.google.com/store/apps/details?id=com.kidovid.offlinevideoplayer) | Kotlin, Compose, Media3 |
 
 **🎈 Web games**
 
-| Project | What it does |
-|---|---|
-| [kids-games](https://github.com/mazillka/kids-games) | 31 free, ad-free browser games for children aged 3 to 8, in Ukrainian and English — [play](https://mazillka.github.io/kids-games/) |
+| Project | What it does | Stack |
+|---|---|---|
+| [kids-games](https://github.com/mazillka/kids-games) | 31 free, ad-free browser games for children aged 3 to 8, in Ukrainian and English — [play](https://mazillka.github.io/kids-games/) | JavaScript, HTML, CSS |
 
 ### 💼 Experience
 
 | When | Role |
-|---|---|
+|---|---|---|
 | 2026 – now | Co-Founder & CTO · pre-seed SaaS |
 | 2015 – now | Software Developer · Independent Creator (extensions, Steam Deck, Home Assistant, Android) |
 | 2023 – 2025 | Senior .NET Full-Stack Engineer · Orange Bees → Kopis (HoneyBrain AI, Comporium, ElderKey) |
